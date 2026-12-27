@@ -2,6 +2,8 @@
 
 GoTalk을 Rust로 옮긴 PostgreSQL + NATS + SSE 채팅 서버입니다. 원본 Go 코드를 옆에 두고 Rust의 소유권, 비동기 실행, 채널, 오류 처리와 운영 전환을 공부하기 위한 프로젝트입니다.
 
+[Rustalk 소개 · cola16](https://dev.cola16.app/#rustalk)
+
 - 원본: [colaH16/gotalk](https://github.com/colaH16/gotalk/tree/1f1bc5a86f3c99c169010dfc496628da6f16c478)
 - [Go → Rust 비교 학습](docs/GO_TO_RUST.md)
 - [환경변수와 실행](docs/CONFIGURATION.md)
